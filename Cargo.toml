@@ -1,0 +1,8 @@
+[package]
+name = "rust_optimization_demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crossbeam = "0.8"
+rayon = "1.8"
